@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/minecraftbackground">
+
+    <Button
+        android:id="@+id/startButton"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:layout_marginTop="300dp"
+        android:layout_marginStart="160dp"
+        android:backgroundTint="@color/white"
+        android:textColor="@color/black"
+        android:text="Start Game" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:layout_marginStart="30dp"
+        android:textSize="25dp"
+        android:textColor="@color/white"
+
+        android:text="Welcome to Block Clicker Game! Please press the start button to begin the game." />
+</RelativeLayout>

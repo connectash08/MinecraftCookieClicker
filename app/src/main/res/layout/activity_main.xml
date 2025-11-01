@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity" >
+
+    <TextView
+        android:id="@+id/scoreText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="20dp"
+        android:layout_marginStart="130dp"
+        android:layout_marginTop="30dp"
+        android:text="Blocks mined: 0" />
+
+    <ImageView
+        android:id="@+id/mineBlock"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginTop="170dp"
+        android:layout_marginStart="130dp"
+        android:onClick="mineBlock"
+        android:clickable="true"
+        android:focusable="true"
+        app:srcCompat="@drawable/diamondblock" />
+
+    <Button
+        android:id="@+id/buyPickaxe"
+        android:layout_width="162dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="470dp"
+        android:onClick="buyPickaxe"
+        android:text="Buy Pickaxe (costs 10 blocks)" />
+
+    <TextView
+        android:id="@+id/pickaxeCount"
+        android:layout_width="118dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="530dp"
+        android:text="Pickaxes Owned - "
+        android:textSize="20dp" />
+
+    <TextView
+        android:id="@+id/blocksPerSecond"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:layout_marginStart="100dp"
+        android:textSize="20dp"
+        android:text="Blocks per second: " />
+
+    <Button
+        android:id="@+id/buyCobblestoneGenerator"
+        android:layout_width="192dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="200dp"
+        android:layout_marginTop="470dp"
+        android:onClick="buyCobblestoneGenerator"
+        android:text="Buy Cobblestone Generator (costs 100 blocks)" />
+
+
+    <ImageView
+        android:id="@+id/pickaxeImage"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="380dp"
+        android:layout_marginStart="60dp"
+        app:srcCompat="@drawable/pickaxeicon" />
+
+    <ImageView
+        android:id="@+id/cobblestoneGeneratorIcon"
+        android:layout_width="140dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="380dp"
+        android:layout_marginStart="230dp"
+        android:onClick="buyCobblestoneGenerator"
+        app:srcCompat="@drawable/cobblestonegenerator" />
+
+    <LinearLayout
+        android:id="@+id/generatorContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="600dp"
+        android:gravity="center" />
+
+
+</RelativeLayout>
